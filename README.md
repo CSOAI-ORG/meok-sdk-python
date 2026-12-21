@@ -119,3 +119,12 @@ The signing key never leaves the server. The verifier re-derives the canonical b
 ## License
 
 MIT — © 2026 MEOK AI Labs / CSOAI LTD.
+
+## Experimental detached research receipt verification
+Install the optional `meok-sdk[research-authority]` extra. Import
+`verify_research_receipt` from `meok_sdk.research_authority` to check an
+isolated test receipt with separately pinned operator and reviewer public
+keys, expected challenge SHA-256, and explicit verification time. This is
+historical evidence verification, not live authority, payment settlement,
+revocation, replay protection, certification or production approval. The
+existing HMAC API is unchanged.
